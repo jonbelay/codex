@@ -1,0 +1,3 @@
+// X feedback (x-2019554393713176924)
+// https://x.com/bfioca/status/2019554393713176924
+// RT @altryne: The most maybe under-rated part of the new GPT 5.3-codex is the ability to steer it, in the middle of the through processes!…
