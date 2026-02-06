@@ -1,0 +1,3 @@
+// X feedback (x-2019554379993591943)
+// https://x.com/KalekMich7668/status/2019554379993591943
+// codex 5.3 has a bug of apply_patch, wtf...
